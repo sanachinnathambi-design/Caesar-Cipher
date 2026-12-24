@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Caesar Cipher Tool</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Caesar Cipher Tool</h1>
+    <p>Encrypt and Decrypt Your Messages</p>
+
+    <div class="container">
+      <textarea id="message" placeholder="Enter your message"></textarea>
+
+      <input type="number" id="shift" value="3" min="0" max="25" />
+
+      <button onclick="encryptMessage()">Encrypt</button>
+      <button onclick="decryptMessage()">Decrypt</button>
+
+      <h3>Result</h3>
+      <div class="result" id="result">Your result will appear here</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
